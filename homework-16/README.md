@@ -8,5 +8,3 @@
 
 В Qt Creator откройте `qt-homework.pro`, выберите комплект Desktop Qt
 и нажмите кнопку запуска.
-
-[Документация QCheckBox](https://doc.qt.io/archives/qt-5.15/qcheckbox.html)
