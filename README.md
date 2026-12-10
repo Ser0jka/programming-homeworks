@@ -12,6 +12,7 @@
 | [`homework-12`](homework-12) | Перегрузка операторов в классе «Банковский счёт» |
 | [`homework-13`](homework-13) | Шаблон класса «Вектор» |
 | [`homework-14`](homework-14) | ЛР №13, стандартные контейнеры `stack` и `queue` |
+| [`homework-15`](homework-15) | ЛР №14, `vector` и стандартные алгоритмы |
 | [`control-work-2/variant-1`](control-work-2/variant-1) | КР №2, вариант 1 «Дерево» |
 
 ## Сборка
